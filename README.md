@@ -30,7 +30,9 @@ RLProject/
 ### Dependencies and Installation Instructions
 All dependencies required for this project to function are listed in requirements.txt. Please run the following command or ensure that your environmeent has them installed before attempting to run any of the project files.
 
-```pip install -r requirements.txt```
+```
+pip install -r requirements.txt
+```
 ### Replicating Training and Evaluation
 All evaluation functions are located in `evaluation.py` if attempting to extend or reproduce the experiment outside of the interactive jupyter notebook use the evaluation functions offered in this file. The `config.py`, `items.py`, `champ_stats.py`, and `opponents.py` files configure the global experimental champion features and experimental parameters and should be used as templates for experimental extensions or for result replication. All results can be replicated through the `analysis.ipynb` notebook following the markdown instructions there.
 ### Reproducing Figures
